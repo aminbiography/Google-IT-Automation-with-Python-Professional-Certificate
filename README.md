@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Project-Industry%20Professional-orange?style=for-the-badge&labelColor=green" alt="Industry Professional">
+  <img src="https://img.shields.io/badge/Project%20Type-Industry%20Professional-orange?style=for-the-badge&labelColor=green" alt="Industry Professional">
 </p>
 
 ---
