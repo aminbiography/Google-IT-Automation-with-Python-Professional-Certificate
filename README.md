@@ -6,7 +6,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Project%20Type-Industry%20Professional-orange?style=for-the-badge&labelColor=green" alt="Industry Professional">
 </p>
-
+  
 ---
 
 **Crash Course on Python – Google** — A structured professional training repository based on Google's *Crash Course on Python*, part of the Google IT Automation with Python Professional Certificate program, delivered through Coursera.
