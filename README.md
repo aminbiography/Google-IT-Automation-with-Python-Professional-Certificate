@@ -1,4 +1,4 @@
-<p align="center">  
+<p align="center">   
   <img src="https://img.shields.io/badge/aminbiography%20%7C%20Repository-30-skyblue?style=for-the-badge&labelColor=green" alt="aminbiography | Repository No. 30">
   <img src="https://img.shields.io/static/v1?label=Project&amp;message=Python%20Programming&amp;color=purple&amp;style=for-the-badge&amp;labelColor=green" alt="Project - Python Programming">
 </p>
